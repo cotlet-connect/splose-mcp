@@ -1,0 +1,29 @@
+[project]
+name = "splose-mcp"
+version = "1.1.0"
+description = "Connect splose to Claude Code, ChatGPT and any AI agent through Cotlet.dev, a hosted MCP server. No splose API key needed."
+readme = "README.md"
+license = "Elastic-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Cotlet.dev", email = "contact@cotlet.dev" }]
+keywords = ["splose", "splose api", "splose mcp", "mcp server", "claude", "chatgpt", "ai agent", "cotlet"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Office/Business"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://cotlet.dev/integrations/mcp/splose?utm_source=pypi&utm_medium=package&utm_campaign=splose"
+Source = "https://github.com/cotlet-connect/splose-mcp"
+
+[project.scripts]
+splose-mcp = "splose_agent:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel.force-include]
+"splose_agent.py" = "splose_agent.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["splose_agent.py", "README.md", "LICENSE", "mcp.json", "Dockerfile", "glama.json", "skills", "examples", ".cursor"]
