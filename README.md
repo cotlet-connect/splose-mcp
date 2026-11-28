@@ -115,6 +115,82 @@ python3 splose_agent.py tools     # list Cotlet.dev tools
 python3 splose_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in splose
+
+These are real jobs splose users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in splose account.
+
+### NDIS funding and budgets
+
+#### Can AI check NDIS budgets in splose and tell me which clients will run out of funding?
+
+Yes. splose splits a case budget into funding periods and warns when you overbook. With Cotlet, ChatGPT or Claude reads the budget left and the booked sessions on each case in your signed-in splose account and lists the clients who will run out first.
+
+Ask your agent: "Read the funding periods on my NDIS cases in splose and list clients who will use up their budget before the period ends at the current booking rate."
+
+As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it as an endpoint, then call it every Monday from n8n, Make, Zapier or a script.
+
+### Invoices and payments
+
+#### Can AI find splose appointments that haven't been invoiced?
+
+Yes. splose can invoice in batches, but it does not flag what was missed. With Cotlet, your agent lists last week's completed appointments with no invoice in your signed-in splose account, grouped by funder. Nothing changes until you say yes.
+
+Ask your agent: "List last week's completed splose appointments that still have no invoice, grouped by funder, with client, practitioner and date."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to send the list to your bookkeeper.
+
+#### Can AI chase unpaid splose invoices from plan managers?
+
+Yes. splose has an Aged Debtors report and automatic reminders. With Cotlet, your agent reads unpaid invoices in your splose account, splits plan managers, self managed and private clients, and drafts a reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "List splose invoices unpaid after 14 days, split plan managers, self managed and private clients, and draft a reminder for each payer."
+
+As an API endpoint: Yes. Save the unpaid invoice list as an endpoint in Cotlet and call it every week from n8n, Make or Zapier.
+
+#### Can AI report short notice cancellations in splose for NDIS billing?
+
+Yes. splose records cancellation reasons and can apply a fee or mark an appointment do not invoice by notice period. With Cotlet, your agent reads this month's cancellations and no shows per practitioner and lists the short notice ones that may be billable. Nothing changes until you say yes.
+
+Ask your agent: "Count this month's splose cancellations and no shows per practitioner and list the short notice ones that may be billable under NDIS rules."
+
+As an API endpoint: Yes. Save the monthly count as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script.
+
+### Notes and documentation
+
+#### Can AI check which splose appointments are missing progress notes?
+
+Yes. splose has progress note templates but no weekly list of what is still unwritten. With Cotlet, your agent reads this week's appointments in your signed-in splose account and lists each practitioner's appointments without a progress note.
+
+Ask your agent: "List this week's splose appointments that have no progress note, grouped by practitioner, with client and date."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every Friday afternoon from n8n, Make or Zapier to email each practitioner.
+
+### Waitlist and clients
+
+#### Can AI match waitlist clients to free slots in splose?
+
+Partly. splose shows waitlist matches in the calendar, sorted by who has waited longest. With Cotlet, your agent reads the waitlist and free slots in your signed-in splose account and proposes the best matches for a service such as OT. Nothing is booked until you say yes.
+
+Ask your agent: "List who has waited longest on the splose waitlist for OT and which free slots this month match their preferred days."
+
+#### Can AI find inactive splose clients and draft a check-in?
+
+Yes. With Cotlet, your agent lists clients in your signed-in splose account with no appointment in 8 weeks and no discharge, then drafts a short check-in message for each. Nothing is sent until you say yes.
+
+Ask your agent: "List splose clients with no appointment in 8 weeks and no discharge, and draft a short check-in message for each."
+
+As an API endpoint: Yes. Save the inactive client list as an endpoint in Cotlet and call it monthly from n8n, Make or Zapier.
+
+### Data to sheets and Zapier
+
+#### How do I get splose data, such as new referrals, into Google Sheets or Zapier?
+
+Yes. splose has no Zapier app, and its API needs owner approval and a paid plan. With Cotlet, your agent reads this month's new referrals with source, funder and service in your signed-in splose account and adds them as rows to your Google Sheet. Nothing is added until you say yes.
+
+Ask your agent: "Add this month's new splose referrals to my Google Sheet, one row each with source, funder and service."
+
+As an API endpoint: Yes. Save the referral read as an endpoint in Cotlet that returns JSON, and call it weekly from n8n, Make or Zapier to fill your sheet.
+
 ## Questions from splose users
 
 **Does splose have an API?**
