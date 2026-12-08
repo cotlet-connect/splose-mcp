@@ -169,7 +169,7 @@ As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it eve
 
 #### Can AI match waitlist clients to free slots in splose?
 
-Partly. splose shows waitlist matches in the calendar, sorted by who has waited longest. With Cotlet, your agent reads the waitlist and free slots in your signed-in splose account and proposes the best matches for a service such as OT. Nothing is booked until you say yes.
+Yes. splose shows waitlist matches in the calendar, sorted by who has waited longest. With Cotlet, your agent reads the waitlist and free slots in your signed-in splose account, matches clients to slots for a service such as OT and books them. Nothing is booked until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List who has waited longest on the splose waitlist for OT and which free slots this month match their preferred days."
 
